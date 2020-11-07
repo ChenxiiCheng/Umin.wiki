@@ -9,7 +9,7 @@
   - Response: user: UserEntity
 - Get user by email: `getUserByEmail(email: string!)`
   - Response: user: UserEntity
-- Get all users(including normal user, admin user, super user): `getAllUsers()`
+- Get all users(including normal user, admin user, super user)
   - Response: user[]: [UserEntity]
 - Update user profile: `updateUserInfo(user: {email: string!, nickname: string?, password: string!})`
   - Response: user: UserEntity
