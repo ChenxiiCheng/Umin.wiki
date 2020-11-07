@@ -1,5 +1,4 @@
-## Server-Side API Documentation
-> type!: must give this field; type?: this field is optional
+> type!: must type this field; type?: field is optional
 ### 1. User
 - Create normal user: `createUser(user: {email: string!, nickname: string?, password: string!})`
   - Response: user: UserEntity
